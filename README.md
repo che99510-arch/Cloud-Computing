@@ -155,9 +155,17 @@ The `/logs` endpoint and Logs dashboard show:
 
 ## Testing
 
+Run the backend API tests from `backend/`:
+
 ```bash
-# Health check
-curl http://localhost:8000/health
+python manage.py test api
+```
+
+Run the frontend page tests from `frontend/`:
+
+```bash
+npm test
+```
 
 # Members list
 curl http://localhost:8000/members
